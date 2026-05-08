@@ -1,0 +1,102 @@
+[
+    {
+    "id": 1,
+    "title": "Kung Pao Chicken",
+    "category": "Chinese",
+    "time": "40 mins",
+    "rating": 4.8,
+    "image": "img/kungpaochicken.jpg",
+    "youtube": "https://youtu.be/B5v4wwNYrPg?si=f1wN8yHXxc_pLdkG",
+    "description": "A spicy and flavorful Chinese dish with chicken, peanuts, and vegetables."
+    },
+    {
+    "id": 2,
+    "title": "Sweet and Sour Pork",
+    "category": "Chinese",
+    "time": "45 mins",
+    "rating": 4.5,
+    "image": "img/sweetandsourpork.jpg",
+    "youtube": "https://youtu.be/6xgapMla7LQ?si=_XqIKNzbUuw0WYDG",
+    "description": "A sweet and sour Chinese dish with pork, pineapple, and vegetables."
+    },
+    {
+    "id": 3,
+    "title": "Mapo Tofu",
+    "category": "Chinese",
+    "time": "30 mins",
+    "rating": 4.7,
+    "image": "img/mapotofu.jpg",
+    "youtube": "https://youtu.be/ZfsZwwrTFD4?si=uDPWJeO0LywF7DIN",
+    "description": "A spicy and flavorful Chinese dish with tofu, ground pork, and chili bean paste."
+    },
+    {
+    "id": 4,
+    "title": "Beef and Broccoli",
+    "category": "Chinese",
+    "time": "35 mins",
+    "rating": 4.6,
+    "image": "img/beefandbroccoli.jpg",
+    "youtube": "https://youtu.be/NxXXSgwdLmU?si=MiMwIMttMzmTCcPW",
+    "description": "A classic Chinese dish with tender beef and crisp broccoli in a savory sauce."
+    },
+    {
+    "id": 5,
+    "title": "General Tso's Chicken",
+    "category": "Chinese",
+    "time": "40 mins",
+    "rating": 4.4,
+    "image": "img/generaltsochicken.jpg",
+    "youtube": "https://youtu.be/aBRSi-3B8WQ?si=IgunLRNfAS8LFefZ",
+    "description": "A popular Chinese-American dish with crispy chicken in a sweet and spicy sauce."
+    },
+    {
+    "id": 6,
+    "title": "Szechuan Shrimp",
+    "category": "Chinese",
+    "time": "30 mins",
+    "rating": 4.7,
+    "image": "img/szechanshrimp.jpg",
+    "youtube": "https://youtu.be/Wc3aCSBQ6Kw?si=MAxj_WB7Cykrz-tw",
+    "description": "A spicy and flavorful Chinese dish with shrimp, vegetables, and Szechuan sauce."
+    },
+    {
+    "id": 7,
+    "title": "Egg Fried Rice",
+    "category": "Chinese",
+    "time": "20 mins",
+    "rating": 4.5,
+    "image": "img/eggfriedrice.jpg",
+    "youtube": "https://youtu.be/qH__o17xHls?si=1HlmwKCNFMbdhnz0",
+    "description": "A simple and delicious Chinese dish with rice, eggs, and vegetables."
+    },
+    {
+    "id": 8,
+    "title": "Hot and Sour Soup",
+    "category": "Chinese",
+    "time": "25 mins",
+    "rating": 4.6,
+    "image": "img/hotandsoursoup.jpg",
+    "youtube": "https://youtu.be/dBXeW0vyiNc?si=DaI3dcSEN0Sp8rVw",
+    "description": "A spicy and tangy Chinese soup with tofu, mushrooms, and bamboo shoots."
+    },
+    {
+    "id": 9,
+    "title": "Crispy Duck",
+    "category": "Chinese",
+    "time": "1 hr 30 mins",
+    "rating": 4.8,
+    "image": "img/crispyduck.jpg",
+    "youtube": "https://youtu.be/hZ9SFaM6XVY?si=R8a1MVIwVMeo_Ty-",
+    "description": "A delicious Chinese dish with crispy duck skin and tender meat, served with hoisin sauce and pancakes."
+    },
+    {
+    "id": 10,
+    "title": "Dim Sum",
+    "category": "Chinese",
+    "time": "Varies",
+    "rating": 4.7,
+    "image": "img/dimsum.jpg",
+    "youtube": "https://youtu.be/FKRHHjrvo6A?si=ECkl-EcaLjaZDUptpe",
+    "description": "A variety of small Chinese dishes, including dumplings, buns, and rolls, typically served in a steamer basket."
+    }
+]

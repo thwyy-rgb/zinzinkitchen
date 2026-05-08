@@ -1,0 +1,103 @@
+[
+    {
+        "id": 1,
+        "title": "Kimchi Fried Rice",
+        "category": "Korean",
+        "time": "20 mins",
+        "rating": 4.6,
+        "image": "img/kimchifriedrice.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A delicious Korean dish with fried rice and kimchi."
+
+    },
+    {
+        "id": 2,
+        "title": "Bibimbap",
+        "category": "Korean",
+        "time": "30 mins",
+        "rating": 4.7,
+        "image": "img/bibimbap.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A Korean dish with rice, vegetables, and meat, topped with a fried egg and spicy sauce."
+    },
+    {
+        "id": 3,
+        "title": "Bulgogi",
+        "category": "Korean",
+        "time": "25 mins",
+        "rating": 4.8,
+        "image": "img/bulgogi.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A Korean dish with marinated beef that is grilled or stir-fried."
+    },
+    {
+        "id": 4,
+        "title": "Japchae",
+        "category": "Korean",
+        "time": "30 mins",
+        "rating": 4.5,
+        "image": "img/japchae.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A Korean dish with stir-fried glass noodles and vegetables."
+    },
+    {
+        "id": 5,
+        "title": "Tteokbokki",
+        "category": "Korean",
+        "time": "20 mins",
+        "rating": 4.6,
+        "image": "img/tteokbokki.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A popular Korean street food made with chewy rice cakes in a spicy sauce."
+    },
+    {
+        "id": 6,
+        "title": "Samgyeopsal",
+        "category": "Korean",
+        "time": "25 mins",
+        "rating": 4.7,
+        "image": "img/samgyeopsal.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A Korean dish with grilled pork belly served with various side dishes."
+    },
+    {
+        "id": 7,
+        "title": "Kimchi Jjigae",
+        "category": "Korean",
+        "time": "30 mins",
+        "rating": 4.8,
+        "image": "img/kimchijjigae.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A Korean stew made with kimchi, tofu, and pork."
+    },
+    {
+        "id": 8,
+        "title": "Haemul Pajeon",
+        "category": "Korean",
+        "time": "25 mins",
+        "rating": 4.5,
+        "image": "img/haemulpajeon.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A Korean savory pancake with seafood and green onions."
+    },
+    {
+        "id": 9,
+        "title": "Sundubu Jjigae",
+        "category": "Korean",
+        "time": "30 mins",
+        "rating": 4.7,
+        "image": "img/sundubujjigae.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A Korean stew made with soft tofu, vegetables, and seafood or meat."
+    },
+    {
+        "id": 10,
+        "title": "Gimbap",
+        "category": "Korean",
+        "time": "20 mins",
+        "rating": 4.6,
+        "image": "img/gimbap.jpg",
+        "youtube": "https://youtu.be/example_korean_recipe",
+        "description": "A Korean dish with rice and various fillings rolled in seaweed."
+    }
+]

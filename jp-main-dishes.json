@@ -1,0 +1,102 @@
+[
+    {
+        "id": 1,
+        "title": "Teriyaki Chicken",
+        "category": "Japanese",
+        "time": "30 mins",
+        "rating": 4.6,
+        "image": "img/teriyakichicken.jpg",
+        "youtube": "https://youtu.be/aVo203YQoZM?si=EoVtBrbBcZ2ytlnq",
+        "description": "A savory and sweet Japanese dish with chicken in a teriyaki sauce."
+    },
+    {
+        "id": 2,
+        "title": "Sushi",
+        "category": "Japanese",
+        "time": "60 mins",
+        "rating": 4.8,
+        "image": "img/sushi.jpg",
+        "youtube": "https://youtu.be/ZzLPUoetSHw?si=t5r8um2qFK9HgopP",
+        "description": "A traditional Japanese dish with vinegared rice and various fillings such as fish and vegetables."
+    },
+    {
+        "id": 3,
+        "title": "Ramen",
+        "category": "Japanese",
+        "time": "45 mins",
+        "rating": 4.7,
+        "image": "img/ramen.jpg",
+        "youtube": "https://youtu.be/b9tchq2BGs8?si=vsXMaF1an5P53X5O",
+        "description": "A popular Japanese noodle soup with a rich and flavorful broth, noodles, and various toppings."
+    },
+    {
+        "id": 4,
+        "title": "Tempura",
+        "category": "Japanese",
+        "time": "30 mins",
+        "rating": 4.5,
+        "image": "img/tempura.jpg",
+        "youtube": "https://youtu.be/s1XtDCPIvtE?si=HsC7xKwODec4NdUO",
+        "description": "A Japanese dish of battered and deep-fried seafood and vegetables."
+    },
+    {
+        "id": 5,
+        "title": "Katsu Curry",
+        "category": "Japanese",
+        "time": "40 mins",
+        "rating": 4.6,
+        "image": "img/katsucurry.jpg",
+        "youtube": "https://youtu.be/bLvQutBaaac?si=ZC7X8xv-PdYsAoId",
+        "description": "A Japanese dish with breaded and fried cutlet served with a flavorful curry sauce."
+    },
+    {
+        "id": 6,
+        "title": "Okonomiyaki",
+        "category": "Japanese",
+        "time": "30 mins",
+        "rating": 4.7,
+        "image": "img/okonomiyaki.jpg",
+        "youtube": "https://youtu.be/9rXZfGFh8KI?si=SQqcyrR0qryzxvB3",
+        "description": "A savory Japanese pancake with various ingredients such as cabbage, meat, and seafood."
+    },
+    {
+        "id": 7,
+        "title": "Udon Noodles",
+        "category": "Japanese",
+        "time": "30 mins",
+        "rating": 4.5,
+        "image": "img/udonnoodles.jpg",
+        "youtube": "https://youtu.be/luljUScGJm4?si=tMBodgXNw_qjGg_p",
+        "description": "A Japanese dish with thick wheat noodles served in a flavorful broth with various toppings."
+    },
+    {
+        "id": 8,
+        "title": "Soba Noodles",
+        "category": "Japanese",
+        "time": "30 mins",
+        "rating": 4.6,
+        "image": "img/sobanoodles.jpg",
+        "youtube": "https://youtu.be/0rSmR7Ctg5w?si=H2pReHNK1znRmrNg",
+        "description": "A Japanese dish with thin buckwheat noodles served in a flavorful broth or cold with dipping sauce."
+    },
+    {
+        "id": 9,
+        "title": "Tonkatsu",
+        "category": "Japanese",
+        "time": "30 mins",
+        "rating": 4.7,
+        "image": "img/tonkatsu.jpg",
+        "youtube": "https://youtu.be/jCMnLklCkoU?si=GAPR_e_28iYAi31m",
+        "description": "A Japanese dish with breaded and deep-fried pork cutlet served with a tangy sauce."
+    },
+    {
+        "id": 10,
+        "title": "Miso Soup",
+        "category": "Japanese",
+        "time": "20 mins",
+        "rating": 4.5,
+        "image": "img/misosoup.jpg",
+        "youtube": "https://youtu.be/wshf6yZbhwk?si=U0zRT1HxqkAItcJN",
+        "description": "A traditional Japanese soup made with miso paste, tofu, seaweed, and green onions."
+    }
+]

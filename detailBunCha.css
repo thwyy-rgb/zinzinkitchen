@@ -1,0 +1,239 @@
+/* RESET & CHUNG */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f9f2e2; 
+    color: #5c3d2b; 
+    font-family: 'Quicksand', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.section-label {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-title, .section-label, .step-number, .back-link {
+    font-family: 'Cherry Bomb One', cursive;
+}
+
+
+.recipe-header {
+    padding: 60px 5% 40px;
+    text-align: center;
+}
+
+.back-btn-container {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #ab7a5c;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    color: #5c3d2b;
+    letter-spacing: 1px;
+}
+
+.main-title {
+    font-size: 4rem;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    font-style: italic;
+}
+
+
+.recipe-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.recipe-hero {
+    position: relative;
+    margin-bottom: 80px;
+}
+
+.main-recipe-img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 50px;
+    box-shadow: 25px 25px 0px #ab7a5c; 
+}
+
+.recipe-meta {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    background: #ffffff;
+    width: fit-content;
+    margin: 40px auto 0;
+    padding: 20px 60px;
+    border-radius: 100px;
+    box-shadow: 0 15px 35px rgba(92, 61, 43, 0.1);
+    position: relative;
+    z-index: 10;
+}
+
+.meta-item {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+
+.recipe-content-grid {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+
+.ingredients-box {
+    flex: 1;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 40px;
+    position: sticky;
+    top: 40px; 
+}
+
+.section-label {
+    font-size: 2.2rem;
+    color: #ab7a5c;
+    margin-bottom: 25px;
+}
+
+.ing-item {
+    padding: 15px 0;
+    border-bottom: 1px dashed #e0d5c1;
+    font-weight: 500;
+}
+
+.ing-item:last-child {
+    border-bottom: none;
+}
+
+
+.instructions-box {
+    flex: 1.8;
+    
+}
+
+.step-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 40px;
+    margin-bottom: 30px;
+    transition: transform 0.4s ease;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.02);
+}
+
+.step-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(92, 61, 43, 0.08);
+}
+
+.step-number {
+    font-size: 1.2rem;
+    color: #ab7a5c;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.step-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.step-desc {
+    font-size: 1.1rem;
+    color: #7a6356;
+}
+
+.video-guide {
+    margin: 60px 0;
+    text-align: center;
+}
+
+.video-placeholder {
+    width: 100%;
+    height: 400px;
+    background: #e0d5c1;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ytb-play-btn {
+    background: #ff4757;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.ytb-play-btn:hover {
+    transform: scale(1.1);
+}
+
+
+.recipe-footer {
+    padding: 100px 0 60px;
+    text-align: center;
+}
+
+.footer-text {
+    font-family: 'Cherry Bomb One', cursive;
+    font-size: 1.8rem;
+    color: #ab7a5c;
+}
+
+
+@media (max-width: 992px) {
+    .recipe-content-grid {
+        flex-direction: column;
+    }
+    
+    .ingredients-box {
+        width: 100%;
+        position: static;
+        margin-bottom: 40px;
+    }
+
+    .main-title {
+        font-size: 3rem;
+    }
+
+    .main-recipe-img {
+        height: 350px;
+        box-shadow: 15px 15px 0px #ab7a5c;
+    }
+
+    .recipe-meta {
+        padding: 15px 30px;
+        gap: 20px;
+        font-size: 0.9rem;
+    }
+}

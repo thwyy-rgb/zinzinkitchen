@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking - Zin Zin Kitchen</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="header">
+        <div class="Logo">
+            <a href="#"><img src="img/Logo.png" alt="Logo" /></a>
+        </div>
+        <div class="nav">
+            <a href="#"><h4>Home</h4></a>      
+            <a href="#mainDishes"><h4>Main Dishes</h4></a>
+            <a href="#desserts"><h4>Desserts</h4></a>
+            <a href="#contact"><h4>Contact</h4></a>
+        </div>
+    </div>
+
+    <main>
+        <div class="hero">
+            <img src="img/Hero.png" alt="Hero Banner" />
+            <div class="hero-text">
+                <h2 class="hero-title">Cooking around the world</h2>
+            </div>
+        </div>
+
+        <div class="content">
+            <section class="about">
+                <div class="about-left">
+                    <img src="img/about-food.jpg" alt="About">
+                </div>
+                <div class="about-right">
+                    <h2>About Us 🍓</h2>
+                    <p>
+                        We share recipes from Vietnam, Korea, Japan, Thailand, and many other countries.
+                        <br>All Best Recipes 💗
+                    </p>
+                </div>
+            </section>
+
+            <section class="Recipes" id="mainDishes">
+                <div class="top">
+                    <h2>💗Main Dishes💗</h2>
+                    <p>Discover various delicious recipes</p>
+                </div>
+
+                <div class="bot">
+                    <div class="swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide" data-url="vnMainDishes.html">
+                                <div class="blog">
+                                    <img src="img/blog-image.jpg" alt="Vietnam">
+                                    <p class="slide-note">Vietnam</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide" data-url="krMainDishes.html">
+                                <div class="blog">
+                                    <img src="img/blog-image1.png" alt="Korea">
+                                    <p class="slide-note">Korea</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide" data-url="jpMainDishes.html">
+                                <div class="blog">
+                                    <img src="img/blog-image2.jpg" alt="Japan">
+                                    <p class="slide-note">Japan</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide" data-url="cnMainDishes.html">
+                                <div class="blog">
+                                    <img src="img/blog-image3.jpg" alt="China">
+                                    <p class="slide-note">China</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide" data-url="tlMainDishes.html">
+                                <div class="blog">
+                                    <img src="img/blog-image5.jpg" alt="Thai">
+                                    <p class="slide-note">Thai</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                        <div class="swiper-scrollbar"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="dessert" id="desserts">
+                <h2>✨Most Popular Desserts✨</h2>
+                <div class="cards">
+                    <div class="card" data-url="vnDesserts.html">
+                        <img src="img/card1.jpg" alt="VN">
+                        <h3>Vietnam</h3>
+                    </div>
+                    <div class="card" data-url="krDesserts.html">
+                        <img src="img/card2.jpg" alt="KR">
+                        <h3>Korean</h3>
+                    </div>
+                    <div class="card" data-url="jpDesserts.html">
+                        <img src="img/card3.jpg" alt="JP">
+                        <h3>Japanese</h3>
+                    </div>
+                    <div class="card" data-url="tlDesserts.html">
+                        <img src="img/card4.jpg" alt="TL">
+                        <h3>Thailand</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="why" id="why">
+                <div class="why-left">
+                    <h2>Why choose us 💕</h2>
+                    <p>
+                        Simple recipe, easy-to-find ingredients, perfect for students 💡<br>
+                        Includes detailed instructions + cute pictures 🎀
+                    </p>
+                </div>
+                <div class="why-right">
+                    <img src="img/why.jpg" alt="Why">
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col about-col">
+                <img src="img/Logo.png" alt="Logo" class="footer-logo" />
+                <h3>Zin Zin Kitchen</h3>
+                <p>A place to share a passion for cooking and artistic moments.</p>
+            </div>
+            <div class="footer-col links-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#mainDishes">Main Dishes</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#desserts">Desserts</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-col">
+                <h4>Contact Info</h4>
+                <p>📍 Hanoi, Vietnam</p>
+                <div class="social-icons">
+                    <a href="#">FB</a>
+                    <a href="#">IG</a>
+                    <a href="#">YT</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Zin Zin Kitchen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

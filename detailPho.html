@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phở Bò - Zin Zin Kitchen</title>
+    <link rel="stylesheet" href="detailPho.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Quicksand:wght@400;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="recipe-header">
+      <div class="back-btn-container">
+        <a href="vnMainDishes.html#popular" class="back-link">← Back to Menu</a>
+      </div>
+      <div class="header-content">
+        <div class="main-title">Phở Bò</div>
+        <div class="subtitle">Authentic Vietnamese beef noodle soup</div>
+      </div>
+    </div>
+
+    <div class="recipe-container">
+      <div class="recipe-hero">
+        <img src="img/pho-hero.jpg" alt="Phở Bò" class="main-recipe-img" />
+        <div class="recipe-meta">
+          <div class="meta-item">🕒 180 mins</div>
+          <div class="meta-item">🔥 Medium</div>
+          <div class="meta-item">👥 2-3 Persons</div>
+        </div>
+      </div>
+
+      <div class="recipe-content-grid">
+        <aside class="ingredients-box">
+          <div class="section-label">Ingredients</div>
+          <div class="ingredients-list">
+            <div class="ing-item">1kg Beef bones</div>
+            <div class="ing-item">500g Beef brisket, thinly sliced</div>
+            <div class="ing-item">500g Fresh rice noodles</div>
+            <div class="ing-item">Spices: Star anise, cinnamon, cloves</div>
+            <div class="ing-item">Fresh herbs, lime, chili peppers</div>
+          </div>
+        </aside>
+
+        <main class="instructions-box">
+          <div class="section-label">Instructions</div>
+          <div class="step-card">
+            <div class="step-number">Step 1</div>
+            <div class="step-title">Prepare the Broth</div>
+            <div class="step-desc">Simmer beef bones with spices and herbs for several hours to create a rich, flavorful broth.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-number">Step 2</div>
+            <div class="step-title">Prepare the Accompaniments</div>
+            <div class="step-desc">Prepare fresh herbs, lime wedges, and chili peppers for serving.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-number">Step 3</div>
+            <div class="step-title">Cook the Noodles and Beef</div>
+            <div class="step-desc">Cook the rice noodles according to package instructions. Briefly cook the sliced beef in the hot broth.</div>
+          </div>
+          <div class="step-card">
+            <div class="step-number">Step 4</div>
+            <div class="step-title">Assemble the Pho</div>
+            <div class="step-desc">Place cooked noodles in a bowl, pour hot broth over them, and add the sliced beef.</div>
+          </div>
+        </main>
+      </div>
+
+      <div class="video-guide">
+        <div class="section-label">Video Tutorial </div>
+        <div class="video-placeholder">
+          <a href="https://youtu.be/tcbSm6nSUhM" target="_blank" class="ytb-play-btn">Watch on YouTube</a>
+        </div>
+      </div>
+
+      <div class="comment-section">
+        <div class="section-label">Comments </div>
+        <div class="comment-form">
+          <input type="text" id="userName" placeholder="Your name..." class="comment-input" />
+          <textarea id="userComment" placeholder="Share your thoughts..." class="comment-input text-input"></textarea>
+          <button id="postBtn" class="submit-comment">Post Comment</button>
+        </div>
+        <div id="commentsList" class="comments-list"></div>
+      </div>
+    </div>
+
+    <div class="recipe-footer">
+      <div class="footer-text">Wish you a great meal!</div>
+    </div>
+
+    <script src="detailPho.js"></script>
+  </body>
+</html>

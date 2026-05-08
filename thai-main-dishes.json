@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "title": "Pad Thai",
+    "category": "Thai",
+    "time": "30 mins",
+    "rating": 5,
+    "image": "img/padthai.jpg",
+    "youtube": "https://youtu.be/b7YnoRFuZ9o?si=tqvUOnzJcyidI-dD",
+    "description": "Traditional Pad Thai recipe with a perfect balance of sweet, sour, and savory flavors."
+  },
+  {
+    "id": 2,
+    "title": "Tom Yum Goong",
+    "category": "Thai",
+    "time": "45 mins",
+    "rating": 4.5,
+    "image": "img/tomyum.jpg",
+    "youtube": "https://youtu.be/TLl8n5WJJfI?si=qEmxx2qagM-9tjSo",
+    "description": "A spicy and sour Thai soup with shrimp, lemongrass, and kaffir lime leaves."
+  },
+  {
+    "id": 3,
+    "title": "Green Curry",
+    "category": "Thai",
+    "time": "40 mins",
+    "rating": 4.8,
+    "image": "img/greencurry.jpg",
+    "youtube": "https://youtu.be/rTK8MWYYLko?si=Xmwi_F943M9XwZN2",
+    "description": "A creamy and aromatic Thai curry made with green chilies, coconut milk, and your choice of protein."
+  },
+  {
+    "id": 4,
+    "title": "Massaman Curry",
+    "category": "Thai",
+    "time": "50 mins",
+    "rating": 4.6,
+    "image": "img/massamancurry.jpg",
+    "youtube": "https://youtu.be/K0BzBW_kJog?si=xB3oDMiXlxgL1eUG",
+    "description": "A rich and flavorful Thai curry with Persian influences, typically made with beef or chicken."
+  },
+  {
+    "id":5,
+    "title": "Som Tum",
+    "category": "Thai",
+    "time": "20 mins",
+    "rating": 4.7,
+    "image": "img/somtum.jpg",
+    "youtube": "https://youtu.be/Wvv0dqZ_xa4?si=QJfNOmJZbbtFU7fW",
+    "description": "A refreshing and spicy green papaya salad with lime, fish sauce, and chilies."
+  },
+  {
+    "id": 6,
+    "title": "Mango Sticky Rice",
+    "category": "Thai",
+    "time": "30 mins",
+    "rating": 4.9,
+    "image": "img/mangostickyrice.jpg",
+    "youtube": "https://youtu.be/M7_WdFhI7Hk?si=pHVcQ8GmxmNkly36",
+    "description": "A popular Thai dessert made with sweet sticky rice, ripe mango slices, and coconut milk."
+  },
+  {
+    "id": 7,
+    "title": "Pad Kra Pao",
+    "category": "Thai",
+    "time": "25 mins",
+    "rating": 4.5,
+    "image": "img/padkrapao.jpg",
+    "youtube": "https://youtu.be/xG_jL8luhF0?si=1VJvAx6kSRt22I1j",
+    "description": "A spicy stir-fry dish made with minced meat, holy basil, and chilies, served over rice."
+  },
+  {
+    "id": 8,
+    "title": "Panang Curry",
+    "category": "Thai",
+    "time": "40 mins",
+    "rating": 4.7,
+    "image": "img/panangcurry.jpg",
+    "youtube": "https://youtu.be/Q1-GiGhDf28?si=LYQxiCoX0eXxK-dV",
+    "description": "A rich and creamy Thai curry with a slightly sweet and nutty flavor, typically made with beef or chicken."
+  },
+  {
+    "id": 9,
+    "title": "Thai Basil Chicken",
+    "category": "Thai",
+    "time": "30 mins",
+    "rating": 4.6,
+    "image": "img/thaibasilchicken.jpg",
+    "youtube": "https://youtu.be/entMQMVK4go?si=q89A4sqNP0RoH_7R",
+    "description": "A flavorful stir-fry dish made with chicken, Thai basil, and a savory sauce."
+  },
+  {
+    "id": 10,
+    "title": "Larb Gai",
+    "category": "Thai",
+    "time": "20 mins",
+    "rating": 4.8,
+    "image": "img/larbgai.jpg",
+    "youtube": "https://youtu.be/yCRUvp_JY8E?si=BL2lpPPbfojNZUc3",
+    "description": "A spicy and tangy Thai salad made with minced chicken, lime juice, fish sauce, and fresh herbs."
+}
+]
